@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Corinthia:wght@400;700&display=swap');
+
+:root {
+  --lavender: #CBC3E3; 
+  --burgundy: #800020; 
+  --light-blue: #23A1FF;
+  --buttery-cream: #FFF8E7;
+}
+
+body {
+  background-color: var(--lavender); 
+  font-family: "Bricolage Grotesque", sans-serif;
+}
+
+h1 {
+font-size: 3.35851em;
+font-family: "Corinthia", cursive;
+font-weight: 700;
+font-style: normal;
+}
+
+h2 {
+font-size: 2.4em;
+font-family: "Corinthia", cursive;
+font-weight: 400;
+font-style: normal;
+} 
+
+figure {
+  max-width: 33.3333em;
+  background-color: var(--burgundy);
+  border: solid var(--burgundy) 0.3333em;
+  margin: auto; /*centers the element (the image)*/
+}
+
+figure img {
+  max-inline-size: 100%; /*ensures image doesn't go beyond its max given size AND helps shrink it as I shrink the preview*/
+}
+
+figure figcaption {
+  color: pink;
+}
+
+article p {
+  text-indent: 2em;
+}
+
+p {
+  text-indent: 0; 
+}
+
+main h1, h2 {
+  text-align: center;
+}
+
+main {
+  max-width: 62.5em;
+  background-color: pink;
+  width: 100%;
+  margin: auto;
+  padding: 1.5em;
+  border: 0.5em dashed purple;
+  box-sizing: border-box;
+  color: #800020;
+}
+
+a {
+  color: var(--light-blue);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:visited {
+  color: var(--buttery-cream);
+  font-weight: bold;
+}
